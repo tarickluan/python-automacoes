@@ -4,9 +4,9 @@ Cálculo de distâncias rodoviárias entre Curitiba e cidades de destino dos ped
 
 ## Problema
 
-A operação precisava calcular o frete para centenas de cidades do Brasil.
+A operação precisava calcular o frete para centenas de cidades do Brasil, além disso era necessário verificar a prioridade de envios - destinos mais próximos saiam primeiro - por conta da demanda de estoque.
 A distância rodoviária real entre Curitiba e cada cidade era necessária para definir
-o valor do frete e a viabilidade da entrega.
+o valor do frete e a viabilidade da entrega prioritária.
 
 ## Solução
 
