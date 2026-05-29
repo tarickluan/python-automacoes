@@ -1,8 +1,8 @@
 import pandas as pd
 
 # Definir caminho do arquivo de entrada e saída
-input_file = "C:\\Users\\Tarick\\Documents\\VS CODE\\Clientes Import\\peidos.xlsx"
-output_file = "C:\\Users\\Tarick\\Documents\\VS CODE\\Clientes Import\\resultado extracao saude mulher.xlsx" 
+input_file = "peidos.xlsx"
+output_file = "resultado extracao saude mulher.xlsx" 
 
 # Ler o arquivo Excel
 df = pd.read_excel(input_file)

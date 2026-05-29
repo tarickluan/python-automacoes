@@ -1,7 +1,7 @@
 import pandas as pd
 
-input_file = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Modicos Import\\dados farmacia viva.xlsx'  
-output_file = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Modicos Import\\livros farmacia viva.csv'
+input_file = 'dados farmacia viva.xlsx'  
+output_file = 'livros farmacia viva.csv'
 
 # Carrega o arquivo XLSX em um DataFrame
 df = pd.read_excel(input_file)

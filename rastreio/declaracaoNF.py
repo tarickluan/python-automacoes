@@ -8,7 +8,7 @@ declaracao_pedidos = []
 nota_fiscal_pedidos = []
 
 # Caminho fixo para salvar o arquivo
-CAMINHO_SAIDA = 'C:\\Users\\Tarick\\Documents\\VS CODE\\DeclaracaoNF\\pedidos.xlsx'
+CAMINHO_SAIDA = 'pedidos.xlsx'
 
 def salvar_tabela_excel(declaracao_pedidos, nota_fiscal_pedidos):
     # Cria um DataFrame para os pedidos de declaração

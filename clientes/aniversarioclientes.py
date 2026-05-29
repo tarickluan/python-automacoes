@@ -2,7 +2,7 @@ import pandas as pd
 from datetime import datetime
 
 # Caminho do arquivo fornecido
-file_path = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Clientes Tray\\clientes.xlsx'
+file_path = 'clientes.xlsx'
 
 # Ler o arquivo Excel
 def load_data(file_path):
@@ -53,7 +53,7 @@ def main():
             print(filtered_data)
 
             # Salvar o resultado em um arquivo Excel
-            output_path = f"C:\\Users\\Tarick\\Documents\\VS CODE\\Clientes Tray\\aniversariantes_mes_{month}.xlsx"
+            output_path = f"aniversariantes_mes_{month}.xlsx"
             filtered_data.to_excel(output_path, index=False, engine='openpyxl')
             print(f"Relatório salvo em: {output_path}")
         else:

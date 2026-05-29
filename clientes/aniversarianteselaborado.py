@@ -1,11 +1,11 @@
 import pandas as pd
 
 # === Caminhos dos arquivos ===
-arquivo_mes1 = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Aniversariantes elaborado\\mes 01.xlsx'
-arquivo_mes2 = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Aniversariantes elaborado\\mes 02.xlsx'
-arquivo_mes3 = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Aniversariantes elaborado\\mes 03.xlsx'
-arquivo_clientes = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Aniversariantes elaborado\\clientes.xlsx'
-saida_arquivo = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Aniversariantes elaborado\\aniversariantes_filtrados.xlsx'
+arquivo_mes1 = 'mes 01.xlsx'
+arquivo_mes2 = 'mes 02.xlsx'
+arquivo_mes3 = 'mes 03.xlsx'
+arquivo_clientes = 'clientes.xlsx'
+saida_arquivo = 'aniversariantes_filtrados.xlsx'
 
 # === Entrada do usuário ===
 mes_desejado = input("Digite o número do mês desejado (ex: 04 para Abril): ").zfill(2)

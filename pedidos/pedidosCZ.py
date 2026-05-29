@@ -5,8 +5,8 @@ from openpyxl.styles import Font
 from openpyxl.worksheet.table import Table, TableStyleInfo
 
 
-arquivo_input = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Export\\pedidos.csv'  
-arquivo_output = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Export\\saida.csv'  
+arquivo_input = 'pedidos.csv'  
+arquivo_output = 'saida.csv'  
 
 try:
     

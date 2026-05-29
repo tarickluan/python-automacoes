@@ -1,11 +1,11 @@
 import pandas as pd
 
 # Caminhos dos arquivos de entrada
-arquivo_a = 'C:\\Users\\Tarick\\Documents\\VS CODE\\NCM\\produtos bling.xlsx'
-arquivo_b = 'C:\\Users\\Tarick\\Documents\\VS CODE\\NCM\\produtos tray.xlsx'
+arquivo_a = 'produtos bling.xlsx'
+arquivo_b = 'produtos tray.xlsx'
 
 # Caminho do arquivo de saída
-arquivo_saida = 'C:\\Users\\Tarick\\Documents\\VS CODE\\NCM\\produtos_encontrados.xlsx'
+arquivo_saida = 'produtos_encontrados.xlsx'
 
 try:
     # Leitura dos arquivos XLSX

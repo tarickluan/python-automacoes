@@ -2,9 +2,9 @@ import pandas as pd
 import chardet
 
 # Caminhos dos arquivos (ajuste conforme necessário)
-csv_file_path = 'C:\\Users\\RaYon3\\Documents\\VS CODE\\Enviando tray e contato por produto\\pedidos kit enviando.csv'
-xlsx_file_path = 'C:\\Users\\RaYon3\\Documents\\VS CODE\\Enviando tray e contato por produto\\pedidos tray ge.xlsx'
-output_path = 'C:\\Users\\RaYon3\\Documents\\VS CODE\\Enviando tray e contato por produto\\correspondencias_encontradas.xlsx'
+csv_file_path = 'pedidos kit enviando.csv'
+xlsx_file_path = 'pedidos tray ge.xlsx'
+output_path = 'correspondencias_encontradas.xlsx'
 
 def detectar_encoding(file_path):
     """Detecta o encoding do arquivo"""

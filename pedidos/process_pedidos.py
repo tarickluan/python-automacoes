@@ -50,10 +50,10 @@ import unicodedata
 # ---------------------------
 
 # Nome dos arquivos de entrada/saída (ajuste se quiser)
-PEDIDOS_XLSX = "C:\\Users\\Tarick\\Documents\\VS CODE\\Prioriza\\pedidos.xlsx"
-DESPACHO_CSV = "C:\\Users\\Tarick\\Documents\\VS CODE\\Prioriza\\despacho.csv"
-SAIDA_XLSX = "C:\\Users\\Tarick\\Documents\\VS CODE\\Prioriza\\saida.xlsx"
-NAO_IMPORTADOS_XLSX = "C:\\Users\\Tarick\\Documents\\VS CODE\\Prioriza\\nao_importados.xlsx"
+PEDIDOS_XLSX = "pedidos.xlsx"
+DESPACHO_CSV = "despacho.csv"
+SAIDA_XLSX = "saida.xlsx"
+NAO_IMPORTADOS_XLSX = "nao_importados.xlsx"
 
 # Chave de origem fixa:
 ORIGEM_CIDADE = "Curitiba"

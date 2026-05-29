@@ -39,8 +39,8 @@ def verificar_pedidos_bling_nao_estao_na_tray(df_bling, df_tray):
     return df_faltantes
 
 def main():
-    arquivo_bling = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Dc e Nf\\planilha bling.xlsx'
-    arquivo_tray = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Dc e Nf\\planilha tray.xlsx'
+    arquivo_bling = 'planilha bling.xlsx'
+    arquivo_tray = 'planilha tray.xlsx'
     
     df_bling = tratar_planilha_bling(arquivo_bling)
     df_tray = tratar_planilha_tray(arquivo_tray)
@@ -48,7 +48,7 @@ def main():
     resultado_comparacao = comparar_planilhas(df_bling, df_tray)
     pedidos_somente_bling = verificar_pedidos_bling_nao_estao_na_tray(df_bling, df_tray)
     
-    with pd.ExcelWriter('C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Dc e Nf\\resultado_comparacao.xlsx', engine='openpyxl') as writer:
+    with pd.ExcelWriter('resultado_comparacao.xlsx', engine='openpyxl') as writer:
         resultado_comparacao.to_excel(writer, sheet_name='Discrepâncias Totais', index=False)
         pedidos_somente_bling.to_excel(writer, sheet_name='Pedidos só no Bling', index=False)
 

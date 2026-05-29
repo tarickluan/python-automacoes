@@ -1,8 +1,8 @@
 import pandas as pd
 
 # Caminho para o arquivo XLSX de entrada e o CSV de saída
-input_file = 'C:\\Users\\RaYon3\\Documents\\Python\\modico\\dados.xlsx'  # Substitua pelo caminho do seu arquivo XLSX
-output_file = 'C:\\Users\\RaYon3\\Documents\\Python\\modico\\resultado.csv'
+input_file = 'dados.xlsx'  # Substitua pelo caminho do seu arquivo XLSX
+output_file = 'resultado.csv'
 
 # Carrega o arquivo XLSX em um DataFrame
 df = pd.read_excel(input_file)

@@ -5,7 +5,7 @@ pd.set_option('display.max_colwidth', None)  # Mostra todo o conteúdo das colun
 pd.set_option('display.width', 1000)  # Ajusta a largura total da tabela
 
 # Carrega o arquivo XLSX
-arquivo = 'c:/Users/Tarick/Downloads/Produtos_mais_vendidos.xlsx'
+arquivo = 'Produtos_mais_vendidos.xlsx'
 
 try:
     # Lê o arquivo Excel

@@ -1,9 +1,9 @@
 import pandas as pd
 
 # === Caminhos dos arquivos ===
-arquivo_csv = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Aniversariantes elaborado\\pedidos (29).csv'
-arquivo_clientes = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Aniversariantes elaborado\\clientes.xlsx'
-saida_arquivo = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Aniversariantes elaborado\\aniversariantes_filtrados.xlsx'
+arquivo_csv = 'pedidos (29).csv'
+arquivo_clientes = 'clientes.xlsx'
+saida_arquivo = 'aniversariantes_filtrados.xlsx'
 
 # === Entrada do usuário ===
 mes_desejado = input("Digite o número do mês desejado (ex: 04 para Abril): ").zfill(2)

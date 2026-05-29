@@ -1,11 +1,11 @@
 import pandas as pd
 
 # Caminhos dos arquivos
-csv_1 = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Moto Moto\\pedidos (2).csv'  # Contém: Nome Cliente
-csv_2 = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Moto Moto\\pedidosmotomotoenviando.csv'
-arquivo_xlsx = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Moto Moto\\pintoquesaco.xlsx'  # Contém: Nome do Cliente, Pedido
-arquivo_saida_match = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Moto Moto\\resultado_match.xlsx'
-arquivo_saida_nao_encontrados = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Moto Moto\\nao_encontrados.xlsx'
+csv_1 = 'pedidos (2).csv'  # Contém: Nome Cliente
+csv_2 = 'pedidosmotomotoenviando.csv'
+arquivo_xlsx = 'pintoquesaco.xlsx'  # Contém: Nome do Cliente, Pedido
+arquivo_saida_match = 'resultado_match.xlsx'
+arquivo_saida_nao_encontrados = 'nao_encontrados.xlsx'
 
 # Leitura dos arquivos
 df_xlsx = pd.read_excel(arquivo_xlsx)

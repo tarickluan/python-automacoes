@@ -1,10 +1,10 @@
 import pandas as pd
 
 # === Caminhos dos arquivos ===
-tray_path = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Encontra Pedidos\\pepe tratra.xlsx'
-bling_path = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Encontra Pedidos\\pepe blibli.xlsx'
-enviando_path = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Encontra Pedidos\\pedidos (36).csv'
-saida_relatorio = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Encontra Pedidos\\relatorio_discrepancias.xlsx'
+tray_path = 'pepe tratra.xlsx'
+bling_path = 'pepe blibli.xlsx'
+enviando_path = 'pedidos (36).csv'
+saida_relatorio = 'relatorio_discrepancias.xlsx'
 
 # Leitura dos arquivos
 df_tray = pd.read_excel(tray_path)

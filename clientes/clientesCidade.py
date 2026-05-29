@@ -1,8 +1,8 @@
 import pandas as pd
 
 # Caminho do arquivo de entrada XLSX
-input_xlsx = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Clientes cidade\\Clientes tray.xlsx'
-output_xlsx = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Clientes cidade\\clientes_curitiba.xlsx'
+input_xlsx = 'Clientes tray.xlsx'
+output_xlsx = 'clientes_curitiba.xlsx'
 
 try:
     # Ler o arquivo XLSX

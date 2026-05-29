@@ -3,8 +3,8 @@ import numpy as np
 from openpyxl import load_workbook
 
 # Configuração dos arquivos
-input_file = 'C:\\Users\\RaYon3\\Documents\\VS CODE\\Base Postagem\\Livro Eubiose.xlsx'
-output_file = 'C:\\Users\\RaYon3\\Documents\\VS CODE\\Base Postagem\\Livro Eubiose atualizado.xlsx'
+input_file = 'Livro Eubiose.xlsx'
+output_file = 'Livro Eubiose atualizado.xlsx'
 
 def processar_rastreios():
     """

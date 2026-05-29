@@ -6,7 +6,7 @@ import os
 
 app = Flask(__name__)
 app.config.from_object(Config)
-app.secret_key = 'fitotech2025'  # Definir chave secreta para a sessão
+app.secret_key = os.environ.get('SECRET_KEY', 'dev-only-change-in-production')
 db = SQLAlchemy(app)
 
 class Produto(db.Model):

@@ -1,9 +1,9 @@
 import pandas as pd
 
 # Caminhos dos arquivos
-arquivo_destinatarios = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Roubados jad\\FITO VERDE - PEDIDOS ROUBADOS.xlsx'  # Arquivo com coluna DESTINATARIO
-arquivo_clientes = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Roubados jad\\pedidosjade.xlsx'           # Arquivo com Nome do Cliente, Email e Celular
-arquivo_saida = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Roubados jad\\clientesjad.xlsx'        # Arquivo de saída com os dados combinados
+arquivo_destinatarios = 'FITO VERDE - PEDIDOS ROUBADOS.xlsx'  # Arquivo com coluna DESTINATARIO
+arquivo_clientes = 'pedidosjade.xlsx'           # Arquivo com Nome do Cliente, Email e Celular
+arquivo_saida = 'clientesjad.xlsx'        # Arquivo de saída com os dados combinados
 
 # Lê os arquivos Excel
 df_dest = pd.read_excel(arquivo_destinatarios)

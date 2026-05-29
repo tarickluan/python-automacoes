@@ -1,10 +1,10 @@
 import pandas as pd
 
 # Caminho para o arquivo CSV de entrada
-arquivo_csv = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Extrair origem\\falhas.csv'  # Substitua pelo nome real do seu arquivo
+arquivo_csv = 'falhas.csv'  # Substitua pelo nome real do seu arquivo
 
 # Caminho para o arquivo XLSX de saída
-arquivo_saida = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Extrair origem\\origens_extraidas.xlsx'
+arquivo_saida = 'origens_extraidas.xlsx'
 
 # Leitura do CSV
 df = pd.read_csv(arquivo_csv)

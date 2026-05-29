@@ -26,7 +26,7 @@ def exibir_dados():
         tree.pack(expand=True, fill='both')
 
 # Read CSV file
-file_path = "C:\\Users\\Tarick\\Documents\\VS CODE\\pedidos(1).csv"
+file_path = "pedidos(1).csv"
 df = pd.read_csv(file_path)
 
 # Remove unnamed columns

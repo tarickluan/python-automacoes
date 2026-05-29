@@ -1,7 +1,7 @@
 import pandas as pd
 
-input_file = 'C:\\Users\\RaYon3\\Documents\\VS CODE\\Modicos Import\\dados oleos.xlsx'  
-output_file = 'C:\\Users\\RaYon3\\Documents\\VS CODE\\Modicos Import\\livros oleos essenciais.csv'
+input_file = 'dados oleos.xlsx'  
+output_file = 'livros oleos essenciais.csv'
 
 # Carrega o arquivo XLSX com todas as colunas como string
 df = pd.read_excel(input_file, dtype=str)

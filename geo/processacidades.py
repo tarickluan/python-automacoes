@@ -2,8 +2,8 @@ import pandas as pd
 from pathlib import Path
 
 # ===== Config =====
-INPUT = r"C:\Users\Tarick\Documents\VS CODE\Prioriza\municipios.csv"
-OUTPUT = r"C:\Users\Tarick\Documents\VS CODE\Prioriza\cidades.csv"
+INPUT = r"municipios.csv"
+OUTPUT = r"cidades.csv"
 
 # Mapa IBGE -> UF (código da UF, não do município)
 IBGE_TO_UF = {

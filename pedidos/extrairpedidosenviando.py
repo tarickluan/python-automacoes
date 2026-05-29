@@ -1,10 +1,10 @@
 import pandas as pd
 
 # Caminhos dos arquivos
-csv_file_path = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Enviando\\pedidos (8).csv'
-xlsx_file_path = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Enviando\\pedidos tray loggi.xlsx'
-output_path = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Enviando\\filtered_comparison.xlsx'
-report_path = 'C:\\Users\\Tarick\\Documents\\VS CODE\\Pedidos Enviando\\non_matching_items.xlsx'
+csv_file_path = 'pedidos (8).csv'
+xlsx_file_path = 'pedidos tray loggi.xlsx'
+output_path = 'filtered_comparison.xlsx'
+report_path = 'non_matching_items.xlsx'
 
 try:
     # Ler o arquivo CSV
